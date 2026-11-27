@@ -1,14 +1,14 @@
 {
-    "version": "0.1.9",
+    "version": "0.2.1",
     "description": "Offline speech-to-text for Windows: 33 recognition languages, no cloud, no account, no telemetry",
     "homepage": "https://voxspica.com/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://github.com/alex37529/voxspica/blob/main/LICENSE"
     },
-    "notes": "The recognition model is not in the archive: on the first launch the program asks for a language and downloads one, about 50 MB for a small model and up to 1.8 GB for a large one. Per-language installers that already include a model are published at https://voxspica.4crytobot.xyz/ . The program is not code-signed, so Windows may warn about an unknown publisher.",
-    "url": "https://github.com/alex37529/voxspica/releases/download/v0.1.9/VoxSpica-0.1.9-win64.zip",
-    "hash": "D8F14BDAC04C8223C62358F15BF168469CF742DBE2CC93E326621938CB73BD97",
+    "notes": "The recognition model is not in the archive: on the first launch the program asks for a language and downloads one, about 50 MB for a small model and up to 1.8 GB for a large one. Per-language installers that already include a model are published at https://voxspica.com/downloads . The program is not code-signed, so Windows may warn about an unknown publisher.",
+    "url": "https://github.com/alex37529/voxspica/releases/download/v0.2.1/VoxSpica-0.2.1-win64.zip",
+    "hash": "8421E304E2C5E282F28CB305A6209905624C04DB1776A84A7F660F8243DE18FD",
     "bin": "VoxSpica.exe",
     "checkver": {
         "github": "https://github.com/alex37529/voxspica"
